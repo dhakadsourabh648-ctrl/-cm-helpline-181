@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CM Helpline 181 · Preventive Root-Cause Analytics Layer (P1 Pilot)</title>
+  <meta name="description" content="Analytics layer for Madhya Pradesh CM Helpline 181 & Public Service Management Department: root-cause clustering, repeat-service detection, bilingual NLP, and preventive interventions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Subtle architectural background field for authentic frosted glass refraction -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="ambient-wash wash-teal"></div>
+    <div class="ambient-wash wash-amber"></div>
+    <div class="ambient-wash wash-slate"></div>
+  </div>
+
+  <!-- Top Frosted Glass Header -->
+  <header class="topbar glass-surface">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-seal" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L3 7v6c0 5.25 3.8 9.9 9 11 5.2-1.1 9-5.75 9-11V7l-9-5z"/>
+            <path d="M8.5 12.5l2.5 2.5 4.5-5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <span class="brand-title">CM Helpline 181</span>
+            <span class="pill pill-outline">P1 · Preventive Analytics</span>
+          </div>
+          <span class="brand-subtitle">Public Service Management Dept. · Madhya Pradesh Shadow-Mode Pilot</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary Workspace Views">
+        <button class="nav-tab active" data-view="overview" id="nav-overview">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>Overview &amp; Guide</span>
+        </button>
+        <button class="nav-tab" data-view="workbench" id="nav-workbench">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h12M3 18h8"/><circle cx="18" cy="15" r="3"/><path d="M20.2 17.2L22 19"/></svg>
+          <span>Root-Cause Workbench</span>
+        </button>
+        <button class="nav-tab" data-view="geospatial" id="nav-geospatial">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span>Geospatial &amp; Trends</span>
+        </button>
+        <button class="nav-tab" data-view="nlp-lab" id="nav-nlp-lab">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h11M9.5 4v3M6 7c0 4 2.5 6.5 6 8M11.5 11.5c-1.5 2-3.5 3.5-6 4.5"/><path d="M14 19l3.5-8 3.5 8M15.2 16.5h4.6"/></svg>
+          <span>NLP &amp; Redaction Lab</span>
+        </button>
+        <button class="nav-tab" data-view="governance" id="nav-governance">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><path d="M12 3l8 4v5c0 5-3.5 9-8 10-4.5-1-8-5-8-10V7l8-4z"/></svg>
+          <span>Governance &amp; Pilot</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="btn btn-secondary btn-sm" id="btn-start-tour" title="Launch interactive 4-step walkthrough">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4V8z"/></svg>
+          <span>How to Use</span>
+        </button>
+        <div class="status-indicator" title="All metrics shown in this static prototype use de-identified illustrative pilot data; live department baselines are requested prior to shadow-mode deployment.">
+          <span class="status-dot"></span>
+          <span>Shadow-Mode Demo</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <!-- ==================== VIEW 1: OVERVIEW & USER GUIDE ==================== -->
+    <section id="view-overview" class="view-section active" aria-labelledby="overview-heading">
+      <!-- Executive Hero -->
+      <div class="hero-card glass-elevated">
+        <div class="hero-main">
+          <div class="eyebrow-row">
+            <span class="pill pill-teal">Problem Statement P1 · Software-Only Flagship</span>
+            <span class="pill pill-amber">Goal: Fewer Repeat Complaints</span>
+          </div>
+          <h1 id="overview-heading">Preventive Root-Cause Analytics for CM Helpline 181</h1>
+          <p class="hero-lead">
+            An analytical intelligence layer for the <strong>Public Service Management Department</strong> and line departments. Rather than stopping at faster ticket-level classification, this system groups recurring grievances into <strong>service-delivery root-cause clusters</strong>, flags poor resolution quality, and recommends preventive field interventions to department officers.
+          </p>
+          <div class="hero-cta-row">
+            <button class="btn btn-primary" data-jump="workbench">
+              <span>Explore Root-Cause Workbench</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <button class="btn btn-secondary" id="hero-tour-btn">
+              <span>Start Interactive Walkthrough</span>
+            </button>
+            <button class="btn btn-ghost" data-jump="nlp-lab">
+              <span>Test Bilingual NLP &amp; Redaction</span>
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-brief glass-inset">
+          <h2 class="panel-label">Mandate &amp; Baseline Transparency</h2>
+          <dl class="brief-list">
+            <div>
+              <dt>Proposed Owner</dt>
+              <dd>Public Service Management Dept., CM Helpline 181 &amp; Line Departments</dd>
+            </div>
+            <div>
+              <dt>MP Context &amp; Evidence</dt>
+              <dd>CM Helpline 181 is an established large-scale state channel. <em>Current baseline volumes &amp; SLA figures must be requested directly from the department; figures shown in the workbench are illustrative shadow-mode calibrations.</em></dd>
+            </div>
+            <div>
+              <dt>Pilot Scope</dt>
+              <dd>1 Department · 3–5 Contiguous Districts · 8–12 Weeks (Historical + Shadow Mode)</dd>
+            </div>
+            <div>
+              <dt>Core Guardrail</dt>
+              <dd>Advisory only — zero automated adverse action against complainants or officers.</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <!-- How to Use This Website (Full User Walkthrough) -->
+      <div class="section-block">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Website Overview &amp; Operator Manual</span>
+            <h2>How to Use This Portal</h2>
+          </div>
+          <p class="section-sub">Designed for nodal officers, district collectors, and CM Helpline analysts. Follow these four steps to move from raw grievances to verified preventive interventions.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card glass-surface" data-jump="workbench">
+            <div class="step-num">01</div>
+            <h3>Inspect Root-Cause Clusters</h3>
+            <p>Open the <strong>Root-Cause Workbench</strong> to view recurring complaints grouped by failure pattern, location aggregation, and reopen signals—filtering by department or pilot district.</p>
+            <span class="step-action">Go to Workbench →</span>
+          </article>
+
+          <article class="step-card glass-surface" data-jump="workbench">
+            <div class="step-num">02</div>
+            <h3>Audit Evidence &amp; Resolution Quality</h3>
+            <p>Select any cluster to inspect <strong>de-identified Hindi/English snippets</strong>, check resolution-quality anomalies (like rapid closure without field visit), and review the linked MP service rule.</p>
+            <span class="step-action">Inspect Cluster Drawer →</span>
+          </article>
+
+          <article class="step-card glass-surface" data-jump="nlp-lab">
+            <div class="step-num">03</div>
+            <h3>Test Bilingual NLP &amp; PII Redaction</h3>
+            <p>Use the <strong>NLP &amp; Redaction Lab</strong> to paste or pick Hindi, Hinglish, or English tickets. Observe live phone/Aadhaar masking, consent-gated STT, and near-duplicate cluster matching.</p>
+            <span class="step-action">Open NLP Lab →</span>
+          </article>
+
+          <article class="step-card glass-surface" data-jump="geospatial">
+            <div class="step-num">04</div>
+            <h3>Confirm Interventions &amp; Track Trends</h3>
+            <p>Review <strong>Geospatial &amp; Trends</strong> for district/block hotspots, then submit officer feedback (confirm, override, assign preventive action) which logs directly to the <strong>Governance Audit Trail</strong>.</p>
+            <span class="step-action">View Maps &amp; Governance →</span>
+          </article>
+        </div>
+      </div>
+
+      <!-- Novelty Hypothesis: Before vs After -->
+      <div class="two-col-grid">
+        <div class="glass-surface comparison-card">
+          <div class="card-head">
+            <span class="pill pill-muted">Existing Landscape</span>
+            <h3>Ticket-Level Grievance Handling</h3>
+          </div>
+          <ul class="clean-list muted-list">
+            <li>Routes individual CM Helpline 181 tickets to departments based on static category tags.</li>
+            <li>Optimizes for <em>speed of ticket disposal</em>, encouraging premature or template closures.</li>
+            <li>Same feeder fault or delayed water supply generates 40+ separate tickets with no shared root-cause link.</li>
+            <li>Emerging block-level service breakdowns surface only after public escalation or backlog spikes.</li>
+          </ul>
+        </div>
+
+        <div class="glass-surface comparison-card highlight-border">
+          <div class="card-head">
+            <span class="pill pill-teal">Novelty Hypothesis (P1 Layer)</span>
+            <h3>Root-Cause &amp; Prevention Intelligence</h3>
+          </div>
+          <ul class="clean-list">
+            <li>Clusters near-duplicate Hindi/Hinglish/English tickets into systemic service-delivery root causes.</li>
+            <li>Surfaces <strong>resolution-quality signals</strong>: reopen bursts, &lt;2 hr auto-closures, and callback dissatisfaction.</li>
+            <li>Aggregates repeat-location hotspots at block/feeder level while redacting all complainant PII.</li>
+            <li>Tracks <strong>preventive intervention closure</strong> via officer feedback so repeat complaints actually drop.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Success Measures Overview -->
+      <div class="section-block">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Evaluation Framework</span>
+            <h2>Pilot Success Measures</h2>
+          </div>
+          <p class="section-sub">Five operational &amp; analytical metrics tracked across the 8–12 week single-department pilot.</p>
+        </div>
+        <div class="metrics-overview-grid" id="overview-success-metrics"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: ROOT-CAUSE WORKBENCH ==================== -->
+    <section id="view-workbench" class="view-section" aria-labelledby="workbench-heading">
+      <div class="view-header-row">
+        <div>
+          <span class="section-kicker">Interactive Shadow-Mode Analytics</span>
+          <h1 id="workbench-heading">Root-Cause Clusters &amp; Officer Feedback Loop</h1>
+        </div>
+        <div class="header-tools">
+          <button class="btn btn-secondary btn-sm" id="btn-export-report">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            <span>Export Pilot JSON</span>
+          </button>
+          <button class="btn btn-ghost btn-sm" id="btn-reset-demo" title="Reset officer actions to initial shadow-mode state">
+            <span>Reset State</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic KPI Strip -->
+      <div class="kpi-strip" id="workbench-kpis"></div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar glass-surface">
+        <div class="filter-group">
+          <label for="filter-dept">Department</label>
+          <select id="filter-dept">
+            <option value="all">All Pilot Departments</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-district">District (Aggregated)</label>
+          <select id="filter-district">
+            <option value="all">All 5 Pilot Districts</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-status">Review Status</label>
+          <select id="filter-status">
+            <option value="all">All Statuses</option>
+            <option value="needs_review">Needs Officer Review</option>
+            <option value="confirmed">Root Cause Confirmed</option>
+            <option value="action_assigned">Intervention Active</option>
+            <option value="closed">Intervention Closed</option>
+          </select>
+        </div>
+        <div class="filter-group filter-search">
+          <label for="filter-search">Search Root Cause / Block / Rule</label>
+          <input type="search" id="filter-search" placeholder="e.g., Feeder, Nal Jal, Mutation, Sehore..." />
+        </div>
+      </div>
+
+      <!-- Master-Detail Workbench -->
+      <div class="workbench-split">
+        <div class="cluster-list-col">
+          <div class="list-meta-bar">
+            <span id="cluster-count-label">Showing 0 clusters</span>
+            <span class="mono-note">Sorted by Repeat Risk &amp; Surge Velocity</span>
+          </div>
+          <div id="cluster-list" class="cluster-list" role="list"></div>
+        </div>
+
+        <aside class="inspector-col glass-elevated" id="cluster-inspector" aria-live="polite">
+          <!-- Populated dynamically by JS -->
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: GEOSPATIAL & TRENDS ==================== -->
+    <section id="view-geospatial" class="view-section" aria-labelledby="geo-heading">
+      <div class="view-header-row">
+        <div>
+          <span class="section-kicker">Spatial Privacy Floor: Block / Feeder Aggregation Only</span>
+          <h1 id="geo-heading">Pilot District Hotspots &amp; Emerging Issue Velocity</h1>
+        </div>
+        <div class="pill pill-teal">5 Contiguous MP Pilot Districts · Illustrative Data</div>
+      </div>
+
+      <div class="geo-grid">
+        <!-- Custom SVG District Map -->
+        <div class="glass-elevated geo-map-card">
+          <div class="card-head-inline">
+            <div>
+              <h2>Central MP Pilot Corridor (District Aggregation)</h2>
+              <p class="muted-text">Click a district region to inspect repeat-service hotspots and trend alerts. No street or household coordinates are stored or displayed.</p>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><i class="swatch low"></i>Stable</span>
+              <span class="legend-item"><i class="swatch med"></i>Elevated Repeat</span>
+              <span class="legend-item"><i class="swatch high"></i>Surge Alert</span>
+            </div>
+          </div>
+
+          <div class="svg-map-wrap">
+            <svg id="mp-pilot-map" viewBox="0 0 640 420" role="img" aria-label="Interactive schematic map of 5 Madhya Pradesh pilot districts">
+              <defs>
+                <pattern id="mapGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+                  <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(15,23,42,0.05)" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="640" height="420" rx="14" fill="url(#mapGrid)" />
+
+              <!-- Context outline of surrounding MP region (schematic) -->
+              <path d="M40 70 L240 35 L490 50 L600 155 L575 335 L390 390 L145 375 L45 250 Z" fill="rgba(255,255,255,0.35)" stroke="rgba(15,23,42,0.12)" stroke-dasharray="5 5" stroke-width="1.5"/>
+              <text x="62" y="96" class="map-context-label">Madhya Pradesh · Central Pilot Zone (Schematic Aggregation)</text>
+
+              <!-- District Polygons (clickable) -->
+              <g class="district-shape" data-district="Vidisha" tabindex="0" role="button" aria-label="Vidisha District">
+                <path d="M250 72 L388 64 L420 148 L335 186 L262 152 Z"/>
+                <text x="332" y="122" class="district-name">Vidisha</text>
+                <text x="332" y="140" class="district-stat" id="map-stat-Vidisha"></text>
+              </g>
+
+              <g class="district-shape" data-district="Sehore" tabindex="0" role="button" aria-label="Sehore District">
+                <path d="M122 156 L262 152 L284 242 L182 268 L108 220 Z"/>
+                <text x="195" y="205" class="district-name">Sehore</text>
+                <text x="195" y="223" class="district-stat" id="map-stat-Sehore"></text>
+              </g>
+
+              <g class="district-shape" data-district="Raisen" tabindex="0" role="button" aria-label="Raisen District">
+                <path d="M262 152 L335 186 L420 148 L478 205 L425 270 L284 242 Z"/>
+                <text x="366" y="210" class="district-name">Raisen</text>
+                <text x="366" y="228" class="district-stat" id="map-stat-Raisen"></text>
+              </g>
+
+              <g class="district-shape" data-district="Narmadapuram" tabindex="0" role="button" aria-label="Narmadapuram District">
+                <path d="M182 268 L284 242 L425 270 L398 340 L215 332 Z"/>
+                <text x="305" y="295" class="district-name">Narmadapuram</text>
+                <text x="305" y="313" class="district-stat" id="map-stat-Narmadapuram"></text>
+              </g>
+
+              <g class="district-shape" data-district="Betul" tabindex="0" role="button" aria-label="Betul District">
+                <path d="M215 332 L398 340 L452 375 L258 395 L182 365 Z"/>
+                <text x="315" y="364" class="district-name">Betul</text>
+                <text x="315" y="381" class="district-stat" id="map-stat-Betul"></text>
+              </g>
+
+              <!-- Bhopal Nodal Reference Marker (Non-clickable anchor) -->
+              <g class="nodal-marker">
+                <circle cx="268" cy="184" r="6"/>
+                <circle cx="268" cy="184" r="11" fill="none" stroke="currentColor" stroke-opacity="0.35"/>
+                <text x="280" y="180" class="nodal-label">Bhopal (PSMD / 181 Nodal)</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- District Detail Panel -->
+        <aside class="glass-elevated geo-detail-card" id="district-detail-panel"></aside>
+      </div>
+
+      <!-- Trend Chart & Early Warning Alerts -->
+      <div class="two-col-grid trend-section">
+        <div class="glass-surface chart-card">
+          <div class="card-head-inline">
+            <div>
+              <h3>12-Week Repeat Rate vs. Preventive Impact</h3>
+              <p class="muted-text">Shadow-mode trajectory comparing unclustered repeat complaint baseline against intervention-tracked blocks.</p>
+            </div>
+            <span class="mono-badge">Weeks 1–12</span>
+          </div>
+          <div id="trend-chart-container" class="trend-chart-wrap"></div>
+        </div>
+
+        <div class="glass-surface alerts-card">
+          <div class="card-head-inline">
+            <div>
+              <h3>Early-Warning Trend Alerts</h3>
+              <p class="muted-text">Detected before manual ticket backlog crosses departmental threshold.</p>
+            </div>
+            <span class="pill pill-amber">Live Velocity</span>
+          </div>
+          <div id="trend-alerts-list" class="alerts-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: BILINGUAL NLP & REDACTION LAB ==================== -->
+    <section id="view-nlp-lab" class="view-section" aria-labelledby="nlp-heading">
+      <div class="view-header-row">
+        <div>
+          <span class="section-kicker">Client-Side Bilingual Processing &amp; Privacy Pipeline</span>
+          <h1 id="nlp-heading">Hindi / Hinglish / English NLP &amp; PII Redaction Lab</h1>
+        </div>
+        <div class="pill pill-outline">Zero Server Calls · Runs Locally in Browser</div>
+      </div>
+
+      <div class="nlp-grid">
+        <!-- Input & Controls -->
+        <div class="glass-elevated nlp-input-card">
+          <div class="card-head-inline">
+            <h2>1. Grievance Text &amp; Consent Input</h2>
+            <span class="mono-badge">De-identification Pre-Pass</span>
+          </div>
+
+          <div class="preset-row">
+            <span class="preset-label">Load Sample 181 Ticket:</span>
+            <button class="btn-chip" data-sample="water_hi">Hindi (Jal Jeevan Pump)</button>
+            <button class="btn-chip" data-sample="power_hinglish">Hinglish (Voltage / Reopen)</button>
+            <button class="btn-chip" data-sample="revenue_en">English (Mutation Delay)</button>
+            <button class="btn-chip" data-sample="stt_pii">Voice Transcript + PII</button>
+          </div>
+
+          <div class="consent-bar glass-inset">
+            <label class="toggle-label">
+              <input type="checkbox" id="nlp-stt-consent" checked />
+              <span><strong>Citizen Speech-to-Text Consent Granted</strong> (<code>stt_consent = true</code>)</span>
+            </label>
+            <label class="toggle-label">
+              <input type="checkbox" id="nlp-audio-source" />
+              <span>Input originated from 181 voice call (requires consent to process)</span>
+            </label>
+          </div>
+
+          <textarea id="nlp-input-text" rows="6" placeholder="Type or paste a Hindi (Devanagari), Hinglish, or English grievance... Include sample phone numbers or 12-digit Aadhaar to test automatic redaction."></textarea>
+
+          <div class="nlp-input-footer">
+            <button class="btn btn-primary" id="btn-run-nlp">Analyze, Redact &amp; Match Cluster</button>
+            <span class="muted-text">Tests PII regex masking, script detection, service taxonomy, and cluster similarity.</span>
+          </div>
+        </div>
+
+        <!-- Analysis Output -->
+        <div class="glass-elevated nlp-output-card" id="nlp-output-panel" aria-live="polite">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: GOVERNANCE, GUARDRAILS & PILOT ==================== -->
+    <section id="view-governance" class="view-section" aria-labelledby="gov-heading">
+      <div class="view-header-row">
+        <div>
+          <span class="section-kicker">Safety, Legal &amp; Implementation Architecture</span>
+          <h1 id="gov-heading">Governance Guardrails, 8–12 Week Pilot &amp; Audit Trail</h1>
+        </div>
+        <div class="pill pill-teal">Human-in-the-Loop Mandatory</div>
+      </div>
+
+      <!-- Guardrails Grid -->
+      <div class="guardrails-grid">
+        <article class="glass-surface guardrail-card">
+          <div class="guardrail-icon warn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+          </div>
+          <h3>No Automated Adverse Action</h3>
+          <p>Model outputs never trigger automatic penalties, show-cause notices, or complaint closures against officers or citizens. Every intervention requires explicit departmental officer review.</p>
+        </article>
+
+        <article class="glass-surface guardrail-card">
+          <div class="guardrail-icon teal">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          </div>
+          <h3>Identity Protection &amp; PII Redaction</h3>
+          <p>Phone numbers, Aadhaar/Samagra IDs, and personal names are redacted prior to embedding or display. Geospatial dashboards aggregate at Block or Feeder level (&ge;10 households).</p>
+        </article>
+
+        <article class="glass-surface guardrail-card">
+          <div class="guardrail-icon slate">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2M12 19v4M8 23h8"/></svg>
+          </div>
+          <h3>Consent-Gated Speech-to-Text</h3>
+          <p>Audio transcription is executed strictly when documented citizen consent exists. Non-consented calls remain on structured operator text notes only.</p>
+        </article>
+
+        <article class="glass-surface guardrail-card">
+          <div class="guardrail-icon amber">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+          </div>
+          <h3>Explainable &amp; Auditable Outputs</h3>
+          <p>Each cluster exposes matched bilingual evidence, service-standard references, confidence score, and every officer override in an append-only audit log.</p>
+        </article>
+      </div>
+
+      <!-- Pilot Roadmap -->
+      <div class="glass-elevated roadmap-card">
+        <div class="card-head-inline">
+          <div>
+            <h2>8–12 Week Pilot Blueprint (1 Department · 3–5 Districts)</h2>
+            <p class="muted-text">Phased roll-out using de-identified historical data followed by a non-disruptive shadow-mode trial.</p>
+          </div>
+        </div>
+        <div class="roadmap-phases">
+          <div class="phase-item glass-inset">
+            <span class="phase-badge">Weeks 1–3 · Phase 1</span>
+            <h3>Historical De-Identified Calibration</h3>
+            <p>Ingest 12 months of de-identified 181 tickets, status transitions, and reopen flags for 1 selected department. Baseline repeat complaint rate &amp; validate PII redaction recall.</p>
+          </div>
+          <div class="phase-item glass-inset">
+            <span class="phase-badge">Weeks 4–7 · Phase 2</span>
+            <h3>Shadow-Mode Validation</h3>
+            <p>Run daily clustering &amp; trend alerts alongside live 181 workflows without altering ticket routing. Measure Classification F1, emerging-issue detection lead time, and officer review acceptance.</p>
+          </div>
+          <div class="phase-item glass-inset">
+            <span class="phase-badge">Weeks 8–12 · Phase 3</span>
+            <h3>Preventive Intervention Trial</h3>
+            <p>District nodal officers review root-cause clusters, approve preventive field actions, and track closure rates against a matched control district to quantify repeat-complaint reduction.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Audit Log -->
+      <div class="glass-elevated audit-card">
+        <div class="card-head-inline">
+          <div>
+            <h2>Model &amp; Officer Decision Audit Log</h2>
+            <p class="muted-text">Automatically updates whenever you confirm a root cause, override a classification, or close an intervention in the Workbench.</p>
+          </div>
+          <span class="mono-badge" id="audit-count-badge">0 entries</span>
+        </div>
+        <div class="table-scroll">
+          <table class="audit-table">
+            <thead>
+              <tr>
+                <th>Timestamp</th>
+                <th>Actor</th>
+                <th>Cluster / Event</th>
+                <th>Action Taken</th>
+                <th>Explainability / Guardrail Note</th>
+              </tr>
+            </thead>
+            <tbody id="audit-log-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Guided Tour Modal / Spotlight Overlay -->
+  <div id="tour-overlay" class="tour-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="tour-title">
+    <div class="tour-dialog glass-elevated">
+      <div class="tour-header">
+        <span class="pill pill-teal" id="tour-step-badge">Step 1 of 4</span>
+        <button class="icon-close" id="tour-close" aria-label="Close walkthrough">&times;</button>
+      </div>
+      <h2 id="tour-title">Welcome to the CM Helpline 181 Analytics Portal</h2>
+      <p id="tour-body"></p>
+      <div class="tour-tip glass-inset" id="tour-tip"></div>
+      <div class="tour-footer">
+        <button class="btn btn-ghost btn-sm" id="tour-prev">Previous</button>
+        <div class="tour-dots" id="tour-dots"></div>
+        <button class="btn btn-primary btn-sm" id="tour-next">Next Step</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-region" class="toast-region" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>P1 Flagship · Preventive Root-Cause Analytics Layer for CM Helpline 181 (Public Service Management Department)</span>
+      <span>Static HTML/CSS/JS Build · De-identified Shadow-Mode Prototype · GitHub Pages Ready</span>
+    </div>
+  </footer>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/nlp-engine.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
